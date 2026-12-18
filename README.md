@@ -1,2 +1,3 @@
 # stockwatch-public
-Public Top-100 halal stock screen output (read-only data for the Xbot dashboard)
+Read-only output of the Stock Watch screener (halal-only Top 100). Updated automatically by GitHub Actions in the private screener repo.
+Files in `data/`: latest.json, signal.json, prices.json, scorecard.json, health.json. Not financial advice.
